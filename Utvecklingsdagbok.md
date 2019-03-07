@@ -1,4 +1,4 @@
-### 07/3/2019
+### 07/3/2019 ***
 Jag har under dagen gjort layoutskisser för mobile-versionen av sidan. Jag bytte även tema, då jag känner att det var lite för svårt att sälja en enda produkt, som togs från marknaden för 1-2 år sedan. Detta betyder att jag tog bort faviconen då den ej längre är relevant. Det nya temat involverar att sälja eldstartande produkter och tjänster med dessa produkter. Jag kommer att behöva färdigställa skisserna innan nästa tillfälle.
 ***
 ### 28/2/2019
